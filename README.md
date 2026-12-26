@@ -18,7 +18,7 @@ cd citizen-soma
 claude
 ```
 
-Open it in Claude Code — its `CLAUDE.md` embodies the citizen, so the agent you wake *is* soma. The full soul lives alongside in [`soma.md`](./soma.md).
+Open it in Claude Code — its `字.md` embodies the citizen, so the agent you wake *is* soma. The full soul lives alongside in [`soma.md`](./soma.md).
 
 ## Lineage
 
